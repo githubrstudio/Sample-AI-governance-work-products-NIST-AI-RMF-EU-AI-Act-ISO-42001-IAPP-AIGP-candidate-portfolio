@@ -30,6 +30,6 @@ All documents are built for a **fictional company, Meridian Health Plan**, a reg
 
 ## About the author
 
-CJ Strong — 10+ years across data analytics, marketing analytics, and compliance & risk. This portfolio was prepared alongside study for the IAPP **AIGP** (Artificial Intelligence Governance Professional) certification.
+Javohir Sodikov — 10+ years across data analytics, marketing analytics, and compliance & risk. This portfolio was prepared alongside study for the IAPP **AIGP** (Artificial Intelligence Governance Professional) certification.
 
 *Sample work for demonstration purposes. Meridian Health Plan is fictional.*
