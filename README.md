@@ -1,6 +1,6 @@
 # AI Governance Portfolio
 
-**Sample AI governance work products** prepared by CJ Strong — data analytics, marketing analytics, and compliance & risk professional (10+ years) transitioning into AI governance and AI risk roles.
+**Sample AI governance work products** prepared by Javohir Sodikov — data analytics, marketing analytics, and compliance & risk professional (10+ years) transitioning into AI governance and AI risk roles.
 
 All documents are built for a **fictional company, Meridian Health Plan**, a regional health insurer with ~2,400 employees. No real employer systems, data, or incidents are referenced. The point of the portfolio is to demonstrate the work itself: how an AI program gets inventoried, risk-tiered, assessed, governed by policy, and extended to vendors.
 
